@@ -1,0 +1,39 @@
+{
+  "toy_market": {
+    "payoff in M = 1, 2, 3": {
+      "$1 if M = 1": "1 0 0",
+      "$1 if M = 2": "0 1 0",
+      "$1 if M = 3": "0 0 1",
+      "riskless bond": "1 1 1"
+    },
+    "paper": {
+      "$1 if M = 1": 0.2,
+      "$1 if M = 2": 0.6,
+      "$1 if M = 3": 0.1,
+      "riskless bond": 0.9
+    },
+    "ours": {
+      "$1 if M = 1": 0.2,
+      "$1 if M = 2": 0.6,
+      "$1 if M = 3": 0.1,
+      "riskless bond": 0.9
+    }
+  },
+  "table2_check": {
+    "cells": 19,
+    "equal": 15,
+    "off by 0.1": 4,
+    "largest gap": 0.1
+  },
+  "table3_check": {
+    "printed cells": 143,
+    "equal": 124,
+    "off by 0.1": 19,
+    "largest gap": 0.1
+  },
+  "elasticity_gaps": {
+    "0.7": 7.558626549730718e-05,
+    "1.0": 2.2603914459962127e-05,
+    "1.3": 2.834198810663935e-05
+  }
+}
